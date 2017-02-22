@@ -52,6 +52,6 @@
 #### 2. [问题]( https://github.com/harryfyodor/Sanxing-BE/wiki/2.-question%E2%80%94%E9%97%AE%E9%A2%98)
 具体接口有：获取问题，回答问题，问题好评/差评，精品回答，广播问题，广播问题的回答，回答好评/差评
 #### 3. [个人]( https://github.com/harryfyodor/Sanxing-BE/wiki/3.-mine%E2%80%94%E4%B8%AA%E4%BA%BA)
-具体接口有：修改密码，修改个人信息（tags/头像），查看个人回答历史，查看h5的时候返回的页面
+具体接口有：修改密码，修改个人信息（tags/头像），查看个人回答历史，查看h5的时候返回的页面信息
 #### 4. [管理后台]( https://github.com/harryfyodor/Sanxing-BE/wiki/4.-manage%E2%80%94%E7%AE%A1%E7%90%86%E5%90%8E%E5%8F%B0)
 具体接口有：发布广播问题，添加问题，获取精品回答，挑选精品回答

@@ -55,3 +55,8 @@
 具体接口有：修改密码，修改个人信息（tags/头像），查看个人回答历史，查看h5的时候返回的页面信息
 #### 4. [管理后台]( https://github.com/harryfyodor/Sanxing-BE/wiki/4.-manage%E2%80%94%E7%AE%A1%E7%90%86%E5%90%8E%E5%8F%B0)
 具体接口有：发布广播问题，添加问题，获取精品回答，挑选精品回答
+
+### 三、技术细节
+#### 1. 数据库使用Mongodb，使用Mongoose，详细文档可以上官网查阅。
+#### 2. session缓存使用redis，在打开server之前要记得打开redis服务器。
+#### 3. 使用babel转义，routes中使用async/await处理异步。

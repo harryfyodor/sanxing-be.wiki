@@ -60,3 +60,4 @@
 #### 1. 数据库使用Mongodb，使用Mongoose，详细文档可以上官网查阅。
 #### 2. session缓存使用redis，在打开server之前要记得打开redis服务器。
 #### 3. 使用babel转义，routes中使用async/await处理异步。
+#### 4. 在dev分支上进行开发，clone下来之后记得checkout，push或者pull都在dev分支上。

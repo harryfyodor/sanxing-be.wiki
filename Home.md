@@ -48,16 +48,25 @@
 </table>
 ### 二、接口目录
 #### 1. [用户]( https://github.com/harryfyodor/Sanxing-BE/wiki/1.-user%E2%80%94%E7%94%A8%E6%88%B7)
-具体接口有：登录，注册，忘记密码，输入个人tags
+具体接口有：登录，注册，获取tags，选择个人tags
 #### 2. [问题]( https://github.com/harryfyodor/Sanxing-BE/wiki/2.-question%E2%80%94%E9%97%AE%E9%A2%98)
-具体接口有：获取问题，回答问题，问题好评/差评，精品回答，广播问题，广播问题的回答，回答好评/差评
+具体接口有：获取问题，回答问题，问题好评/差评，广播问题，广播问题的回答，回答好评/差评
 #### 3. [个人]( https://github.com/harryfyodor/Sanxing-BE/wiki/3.-mine%E2%80%94%E4%B8%AA%E4%BA%BA)
-具体接口有：修改密码，修改个人信息（tags/头像），查看个人回答历史，查看h5的时候返回的页面信息
+具体接口有：查看历史，查看周报（词卡，量化数据，推荐文章，精选回答）
 #### 4. [管理后台]( https://github.com/harryfyodor/Sanxing-BE/wiki/4.-manage%E2%80%94%E7%AE%A1%E7%90%86%E5%90%8E%E5%8F%B0)
-具体接口有：发布广播问题，添加问题，获取精品回答，挑选精品回答
+具体接口有：发布广播问题，添加/修改/删除问题，tags管理，对应tags添加文章
 
 ### 三、技术细节
-#### 1. 数据库使用Mongodb，使用Mongoose，详细文档可以上官网查阅。
-#### 2. session缓存使用redis，在打开server之前要记得打开redis服务器。
-#### 3. 使用babel转义，routes中使用async/await处理异步。
-#### 4. 在dev分支上进行开发，clone下来之后记得checkout，push或者pull都在dev分支上。
+1. 数据库使用Mongodb，使用Mongoose，详细文档可以上官网查阅。
+Mongodb就使用默认端口。
+2. session缓存使用redis，在打开server之前要记得打开redis服务器。
+Redis就使用默认端口。（主要用来存储session）
+3. 使用babel转义，routes中使用async/await处理异步吧。
+4. 在dev分支上进行开发，clone下来之后记得checkout，push或者pull都在dev分支上。
+```
+git clone git@....
+git checkout -b dev
+git pull origin dev
+// 修改完，上传前先add，commit，pull再：
+git push origin dev
+```

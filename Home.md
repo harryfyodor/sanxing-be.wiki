@@ -53,7 +53,7 @@
 具体接口有：获取问题，<del>回答问题，问题好评，广播问题，广播问题的回答，回答好评</del>
 #### 3. [个人]( https://github.com/harryfyodor/Sanxing-BE/wiki/3.-mine%E2%80%94%E4%B8%AA%E4%BA%BA)
 具体接口有：查看历史，查看周报（词卡，量化数据，推荐文章，精选回答）
-<del>#### 4. [管理后台]( https://github.com/harryfyodor/Sanxing-BE/wiki/4.-manage%E2%80%94%E7%AE%A1%E7%90%86%E5%90%8E%E5%8F%B0)</del>
+#### 4. [管理后台]( https://github.com/harryfyodor/Sanxing-BE/wiki/4.-manage%E2%80%94%E7%AE%A1%E7%90%86%E5%90%8E%E5%8F%B0)
 <del>具体接口有：发布广播问题，添加/修改/删除问题，tags管理，对应tags添加文章</del>
 
 ### 三、技术细节

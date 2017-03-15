@@ -46,6 +46,7 @@
         <td>服务器内部错误，相应cnmsg信息会直接提示用户。</td>
     </tr>
 </table>
+
 ### 二、接口目录
 #### 1. [用户]( https://github.com/harryfyodor/Sanxing-BE/wiki/1.-user%E2%80%94%E7%94%A8%E6%88%B7)
 <del>具体接口有：登录，注册，获取tags，选择个人tags</del>
